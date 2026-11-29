@@ -517,3 +517,37 @@ Made with 🔍 by **Praharsh Kumar**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-praharshkumar23-blue?logo=linkedin)](https://linkedin.com/in/praharshkumar23)
 [![GitHub](https://img.shields.io/badge/GitHub-praharshkumar23-black?logo=github)](https://github.com/praharshkumar23)
+
+
+## Beginner-Friendly Terms & Safe Use
+
+| Term | Plain-English meaning |
+|---|---|
+| **Phishing** | A social-engineering attack that tries to trick someone into revealing information, opening a malicious file, or visiting a harmful website. |
+| **URL** | The web address used to locate a page or resource. |
+| **Static analysis** | Checking the URL's visible structure and characteristics without opening the page in a browser. |
+| **Typosquatting** | Using a look-alike domain name with small spelling changes to impersonate a trusted site. |
+| **WHOIS** | A lookup service that may provide domain registration details. Some information may be private or unavailable. |
+| **Reputation check** | Comparing an IP address, URL, or file with information reported by security services or users. |
+| **VirusTotal** | A service that aggregates results from multiple security engines and tools. A clean result does not guarantee that a URL is safe. |
+| **AbuseIPDB** | A service that shares reports and confidence information about potentially abusive IP addresses. Reports can be incomplete or inaccurate. |
+| **API / API key** | An API lets software communicate with another service; an API key is a secret credential used to access that service. |
+| **Risk score** | A numeric summary produced from selected signals. It is a prioritization aid, not a guaranteed probability that a URL is malicious. |
+| **False positive / false negative** | A false positive flags something harmless; a false negative misses something malicious. |
+| **IOC** | A clue such as a suspicious URL, domain, IP address, or file hash that may be relevant to an investigation. |
+| **AI semantic analysis** | Using an AI model to interpret context and provide an explanation. Its output can be wrong and must be checked. |
+
+### Safe handling of URLs and API keys
+
+Do not open suspicious links on your normal workstation. Use an isolated analysis environment and follow your organization's process. Submitting a URL to a third-party scanning service may share that URL with the service or its partners, so do not submit private or sensitive URLs without authorization. Store API keys in environment variables or a local secret store; never commit them to GitHub.
+
+
+---
+
+## Maintainer & Learning Notes
+
+Maintained by **Praharsh Kumar** as part of an entry-level cybersecurity and technical learning portfolio. This README is written to help beginners understand the purpose of the project and the terms used in it.
+
+When reusing any dataset, screenshot, sample log, code, or other third-party material, keep the original author's credit and follow the source project's license. Existing source references in this README are retained.
+
+[GitHub](https://github.com/praharshkumar23) · [LinkedIn](https://www.linkedin.com/in/praharshkumar23)
